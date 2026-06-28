@@ -1,0 +1,322 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#dbeafe 0%,#ede9fe 50%,#fde68a 100%);
+    overflow:hidden;
+    position:relative;
+}
+
+/* Background Glow */
+
+.bg1,
+.bg2{
+    position:absolute;
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    filter:blur(90px);
+    z-index:-1;
+}
+
+.bg1{
+    background:#60a5fa;
+    top:-100px;
+    left:-120px;
+}
+
+.bg2{
+    background:#c084fc;
+    bottom:-100px;
+    right:-120px;
+}
+
+.container{
+    width:95%;
+    max-width:1100px;
+    padding:35px;
+    border-radius:25px;
+    background:rgba(255,255,255,.55);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.6);
+    box-shadow:0 20px 50px rgba(0,0,0,.15);
+}
+
+h1{
+    text-align:center;
+    font-size:2.8rem;
+    color:#1e3a8a;
+}
+
+.subtitle{
+    text-align:center;
+    margin-top:8px;
+    margin-bottom:35px;
+    color:#475569;
+    font-size:16px;
+}
+
+.game-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+    flex-wrap:wrap;
+}
+
+/* =========================
+   PLAYER SECTION
+========================= */
+
+.players{
+    flex:1;
+    min-width:300px;
+}
+
+.players h2{
+    margin-bottom:20px;
+    color:#1e3a8a;
+}
+
+.player-card{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    padding:18px;
+    margin-bottom:20px;
+    background:rgba(255,255,255,.65);
+    border-radius:18px;
+    border:1px solid rgba(255,255,255,.7);
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+/* Player Symbol */
+
+.symbol{
+    width:60px;
+    height:60px;
+    border-radius:18px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:30px;
+    font-weight:700;
+    color:#fff;
+    box-shadow:
+        0 10px 20px rgba(0,0,0,.15),
+        inset 0 2px 8px rgba(255,255,255,.25);
+    transition:.3s;
+}
+
+.symbol:hover{
+    transform:scale(1.08) rotate(-5deg);
+}
+
+/* X */
+
+.x{
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+    border:2px solid rgba(255,255,255,.6);
+    text-shadow:0 2px 6px rgba(0,0,0,.25);
+}
+
+/* O */
+
+.o{
+    background:linear-gradient(135deg,#f43f5e,#fb923c);
+    border:2px solid rgba(255,255,255,.6);
+    text-shadow:0 2px 6px rgba(0,0,0,.25);
+}
+.player-details{
+    flex:1;
+}
+
+.player-details label{
+    display:block;
+    margin-bottom:6px;
+    font-size:14px;
+    font-weight:600;
+    color:#334155;
+}
+
+.player-details input{
+    width:220px;
+    padding:10px 14px;
+    border:none;
+    border-radius:10px;
+    background:#f8fafc;
+    box-shadow:inset 0 0 0 2px #dbeafe;
+    font-size:14px;
+    transition:.3s;
+}
+
+.player-details input:focus{
+    outline:none;
+    box-shadow:inset 0 0 0 2px #2563eb;
+    background:#fff;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+#submit,
+.resetBtn{
+    padding:13px 28px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(135deg,#3b82f6,#6366f1);
+    color:white;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 10px 20px rgba(59,130,246,.3);
+}
+
+#submit:hover,
+.resetBtn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 15px 25px rgba(59,130,246,.4);
+}
+
+.resetBtn{
+    display:block;
+    margin:35px auto 0;
+}
+
+/* =========================
+   TIC TAC TOE BOARD
+========================= */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3,110px);
+    gap:12px;
+    padding:15px;
+    border-radius:20px;
+    background:rgba(255,255,255,.45);
+    backdrop-filter:blur(15px);
+    box-shadow:0 15px 30px rgba(0,0,0,.08);
+}
+/* Tic Tac Toe Cells */
+
+.btn{
+    width:110px;
+    height:110px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(145deg,#ffffff,#eef6ff);
+    border:2px solid #b8d8ff;
+    border-radius:18px;
+
+    font-size:3rem;
+    font-weight:700;
+    color:#2563eb;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 8px 18px rgba(0,0,0,.08),
+        inset 0 1px 0 rgba(255,255,255,.9);
+
+    transition:all .25s ease;
+}
+
+.btn:hover{
+    transform:translateY(-4px) scale(1.03);
+    background:linear-gradient(145deg,#dbeafe,#ffffff);
+    border-color:#60a5fa;
+    box-shadow:
+        0 12px 25px rgba(37,99,235,.18);
+}
+
+.btn:active{
+    transform:scale(.96);
+}
+
+/* X Color */
+.btn.x{
+    color:#2563eb;
+}
+
+/* O Color */
+.btn.o{
+    color:#ef4444;
+}
+
+.btn:hover{
+    transform:translateY(-5px) scale(1.04);
+    background:linear-gradient(145deg,#bfdbfe,#ffffff);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+    .container{
+        padding:25px;
+    }
+
+    .game-container{
+        flex-direction:column;
+        gap:40px;
+    }
+
+    .players{
+        width:100%;
+    }
+
+    .player-details input{
+        width:100%;
+    }
+
+    .grid{
+        grid-template-columns:repeat(3,90px);
+        gap:10px;
+    }
+
+    .btn{
+        width:90px;
+        height:90px;
+        font-size:2.3rem;
+    }
+}
+.winner{
+    background:linear-gradient(135deg,#22c55e,#16a34a);
+    color:#ffffff;
+    border:2px solid #4ade80;
+
+    box-shadow:
+        0 0 15px rgba(34,197,94,.6),
+        0 0 30px rgba(22,163,74,.45);
+
+    animation:winnerGlow .8s ease-in-out infinite alternate;
+}
+
+.WinnerPlayer{
+        background:linear-gradient(135deg,#22c55e,#16a34a);
+    color:#ffffff;
+    border:2px solid #4ade80;
+
+    box-shadow:
+        0 0 15px rgba(34,197,94,.6),
+        0 0 30px rgba(22,163,74,.45);
+
+    animation:winnerGlow .8s ease-in-out infinite alternate;
+}
