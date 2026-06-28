@@ -320,3 +320,7 @@ h1{
 
     animation:winnerGlow .8s ease-in-out infinite alternate;
 }
+
+body{
+    overflow-y: scroll;
+}
