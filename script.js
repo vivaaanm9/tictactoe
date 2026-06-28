@@ -69,7 +69,7 @@ const action = (btn) =>{
         }
         else{
             btn.innerText = "X";
-        }
+        } 
             counter++;
     }
         check();
