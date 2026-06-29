@@ -114,10 +114,10 @@ let resetBtn = document.getElementById("resetBtn");
 resetBtn.addEventListener("click",() => {
 for(let btn of buttons){
     btn.innerText = "";
-    btn.setAttribute("class","btn");
+    btn.style.background = 'linear-gradient(145deg,#ffffff,#eef6ff)';
     gameOver = false;
     counter = 1;
-    playerX.style.background = 'white';
-    playerY.style.background = 'white';
 }
+ playerX.style.background = 'white';
+    playerY.style.background = 'white';
 });
