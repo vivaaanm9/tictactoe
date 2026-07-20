@@ -44,14 +44,11 @@ submitBtn.addEventListener("click", () => {
 
     if(player1 === "" && player2 === "")
     {
-        player1 = "Bot";
-        player2 = "Bot";
-
-        p1.value = "Bot";
-        p2.value = "Bot";
-
-        A = true;
-        B = true;
+        alert("Both cannot be bots");
+        player1 = prompt("Enter the name for Player 1 ");
+        p1.value = player1;
+        player2 = prompt("Enter the name for Player 2 ");
+        p2.value = player2;
     }
     else if(player1 === "")
     {
